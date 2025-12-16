@@ -1,0 +1,167 @@
+[
+  {
+    "id": "7665261d-e08a-4c28-941f-82b5e291242d",
+    "productName": "Chronos Elegance",
+    "brandName": "FOSSIL",
+    "cost": 129.99,
+    "stockAvailable": 45,
+    "imagePath": "/assets/Watch_Images/Image1.jpg",
+    "brandImagePath": "/assets/Watch_Brands/FOSSIL.png",
+    "description": "Classic stainless steel watch with a minimalist dial and leather strap. Perfect for everyday wear.",
+    "category": ["Analog", "Leather Strap", "Casual", "Men's"]
+  },
+  {
+    "id": "4a713b98-142c-4971-8d26-25381a8b191c",
+    "productName": "iWatch Ultra SE",
+    "brandName": "APPLE",
+    "cost": 429.0,
+    "stockAvailable": 88,
+    "imagePath": "/assets/Watch_Images/Image2.jpg",
+    "brandImagePath": "/assets/Watch_Brands/APPLE.png",
+    "description": "Advanced smartwatch with health tracking, GPS, and a rugged aluminum casing.",
+    "category": ["Smartwatch", "Digital", "Fitness", "Unisex"]
+  },
+  {
+    "id": "90e386e5-7977-4b5c-8d14-b81f18e95079",
+    "productName": "Milanese Dress Watch",
+    "brandName": "EMPORIO",
+    "cost": 249.5,
+    "stockAvailable": 32,
+    "imagePath": "/assets/Watch_Images/Image3.jpg",
+    "brandImagePath": "/assets/Watch_Brands/EMPORIO.png",
+    "description": "Sophisticated timepiece featuring a sleek Milanese mesh strap and a refined black dial.",
+    "category": ["Dress", "Mesh Band", "Luxury", "Women's"]
+  },
+  {
+    "id": "22e6e344-998a-4416-8c5c-6c181f7277d3",
+    "productName": "Submariner Pro",
+    "brandName": "ROLEX",
+    "cost": 15500.0,
+    "stockAvailable": 12,
+    "imagePath": "/assets/Watch_Images/Image4.jpg",
+    "brandImagePath": "/assets/Watch_Brands/ROLEX.png",
+    "description": "Iconic automatic diving watch, water-resistant up to 300m, with a ceramic bezel.",
+    "category": ["Automatic", "Diver", "Luxury", "Men's"]
+  },
+  {
+    "id": "8c5912f2-8c43-41c3-8a3a-96e05391d184",
+    "productName": "Gravity Master",
+    "brandName": "G-SHOCK",
+    "cost": 189.95,
+    "stockAvailable": 67,
+    "imagePath": "/assets/Watch_Images/Image5.jpg",
+    "brandImagePath": "/assets/Watch_Brands/G-SHOCK.png",
+    "description": "Extreme shock-resistant watch with world time, stopwatch, and multiple alarms.",
+    "category": ["Sport", "Digital", "Shock Resistant", "Unisex"]
+  },
+  {
+    "id": "35e39665-2244-482a-a925-0524021a83e6",
+    "productName": "Commuter FS5384",
+    "brandName": "FOSSIL",
+    "cost": 155.0,
+    "stockAvailable": 51,
+    "imagePath": "/assets/Watch_Images/Image6.jpg",
+    "brandImagePath": "/assets/Watch_Brands/FOSSIL.png",
+    "description": "Quartz movement chronograph with a polished silver case and a sporty three-link bracelet.",
+    "category": ["Chronograph", "Stainless Steel", "Business", "Men's"]
+  },
+  {
+    "id": "f5f00e99-4d6e-451e-8120-0046f8820063",
+    "productName": "Watch Series 9",
+    "brandName": "APPLE",
+    "cost": 399.99,
+    "stockAvailable": 110,
+    "imagePath": "/assets/Watch_Images/Image7.jpg",
+    "brandImagePath": "/assets/Watch_Brands/APPLE.png",
+    "description": "Latest generation smartwatch offering seamless integration with the iOS ecosystem.",
+    "category": ["Smartwatch", "GPS", "Health Monitor", "Unisex"]
+  },
+  {
+    "id": "b3f07a98-3f5f-4028-a46f-5e60e7e4839c",
+    "productName": "Gianni T-Bar",
+    "brandName": "EMPORIO",
+    "cost": 199.0,
+    "stockAvailable": 40,
+    "imagePath": "/assets/Watch_Images/Image8.jpg",
+    "brandImagePath": "/assets/Watch_Brands/EMPORIO.png",
+    "description": "Elegant rose gold-tone watch with a mother-of-pearl dial and crystal hour markers.",
+    "category": ["Fashion", "Rose Gold", "Dress", "Women's"]
+  },
+  {
+    "id": "c896d8e0-1c31-4835-a131-72f122558661",
+    "productName": "Daytona Cosmograph",
+    "brandName": "ROLEX",
+    "cost": 22000.0,
+    "stockAvailable": 8,
+    "imagePath": "/assets/Watch_Images/Image9.jpg",
+    "brandImagePath": "/assets/Watch_Brands/ROLEX.png",
+    "description": "High-performance racing chronograph, highly coveted and made from Oystersteel.",
+    "category": ["Automatic", "Chronograph", "Luxury", "Men's"]
+  },
+  {
+    "id": "19b8893d-82d2-4363-8a9d-1944510b1062",
+    "productName": "Mudmaster GWG-2000",
+    "brandName": "G-SHOCK",
+    "cost": 379.99,
+    "stockAvailable": 25,
+    "imagePath": "/assets/Watch_Images/Image10.jpg",
+    "brandImagePath": "/assets/Watch_Brands/G-SHOCK.png",
+    "description": "Triple sensor technology (Altimeter/Barometer, Compass, Thermometer) in a robust, mud-resistant case.",
+    "category": ["Outdoor", "Solar", "Survival", "Men's"]
+  },
+  {
+    "id": "71a25178-01d7-4e78-831e-45050f165e30",
+    "productName": "Riley Multifunction",
+    "brandName": "FOSSIL",
+    "cost": 139.0,
+    "stockAvailable": 73,
+    "imagePath": "/assets/Watch_Images/Image11.jpg",
+    "brandImagePath": "/assets/Watch_Brands/FOSSIL.png",
+    "description": "Glitz-accented watch with multifunction sub-dials and a sleek silver-tone finish.",
+    "category": ["Multifunction", "Crystal Accents", "Casual", "Women's"]
+  },
+  {
+    "id": "23a1050a-f73c-44e2-8b63-952458e08d6d",
+    "productName": "Watch SE (2nd Gen)",
+    "brandName": "APPLE",
+    "cost": 249.0,
+    "stockAvailable": 95,
+    "imagePath": "/assets/Watch_Images/Image12.jpg",
+    "brandImagePath": "/assets/Watch_Brands/APPLE.png",
+    "description": "Budget-friendly option for essential health, safety, and connectivity features.",
+    "category": ["Smartwatch", "Budget", "Digital", "Unisex"]
+  },
+  {
+    "id": "3127818e-4f51-4091-a1e9-4e0050e68d2f",
+    "productName": "Luigi Automatic",
+    "brandName": "EMPORIO",
+    "cost": 319.99,
+    "stockAvailable": 28,
+    "imagePath": "/assets/Watch_Images/Image13.jpg",
+    "brandImagePath": "/assets/Watch_Brands/EMPORIO.png",
+    "description": "Skeleton dial automatic watch that showcases the internal movement, with a blue leather strap.",
+    "category": ["Automatic", "Skeleton", "Leather Strap", "Men's"]
+  },
+  {
+    "id": "55f889c1-4b13-431f-9993-976930058e57",
+    "productName": "Datejust 41",
+    "brandName": "ROLEX",
+    "cost": 11500.0,
+    "stockAvailable": 18,
+    "imagePath": "/assets/Watch_Images/Image14.jpg",
+    "brandImagePath": "/assets/Watch_Brands/ROLEX.png",
+    "description": "Classic dress watch known for its timeless design, cyclops lens, and jubilee bracelet.",
+    "category": ["Dress", "Automatic", "Classic", "Unisex"]
+  },
+  {
+    "id": "c161399f-7f91-4e78-a3f2-1a4f0283c748",
+    "productName": "GA-2100 Series",
+    "brandName": "G-SHOCK",
+    "cost": 99.0,
+    "stockAvailable": 120,
+    "imagePath": "/assets/Watch_Images/Image15.jpg",
+    "brandImagePath": "/assets/Watch_Brands/G-SHOCK.png",
+    "description": "The \"CasiOak,\" a popular analog-digital watch with a slim profile and carbon core guard structure.",
+    "category": ["Analog-Digital", "Slim", "Casual", "Men's"]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "productName": "Classy Grey Blazer",
+    "brandName": "H&M",
+    "cost": 84.99,
+    "stockAvailable": true,
+    "imagePath": "/assets/Clothes_Model/Grey_Blazer.jpg",
+    "brandImagePath": "/assets/Clothes_Brand/h&m.png",
+    "description": "A timeless grey blazer that blends sophistication and comfort. Tailored from premium fabric, it’s perfect for both formal meetings and evening outings."
+  },
+  {
+    "id": 6,
+    "productName": "Athletic Black Jacket",
+    "brandName": "Nike",
+    "cost": 95.0,
+    "stockAvailable": true,
+    "imagePath": "/assets/Clothes_Model/Black_Jacket.jpg",
+    "brandImagePath": "/assets/Clothes_Brand/nike.png",
+    "description": "A sleek, performance-ready black jacket from Nike. Lightweight yet warm, it’s made to keep you active in style during any season."
+  },
+  {
+    "id": 14,
+    "productName": "Faux Fur Vest",
+    "brandName": "NB",
+    "cost": 68.0,
+    "stockAvailable": true,
+    "imagePath": "/assets/Clothes_Model/White_Floral_Top.jpg",
+    "brandImagePath": "/assets/Clothes_Brand/nb.png",
+    "description": "A soft faux-fur vest by NB that adds warmth and style to any outfit. Perfect for layering over sweaters and shirts in cooler seasons."
+  },
+  {
+    "id": 20,
+    "productName": "Washed Grey Shorts",
+    "brandName": "Vans",
+    "cost": 45.5,
+    "stockAvailable": true,
+    "imagePath": "/assets/Clothes_Model/Grey_Shirt.jpg",
+    "brandImagePath": "/assets/Clothes_Brand/vans.png",
+    "description": "Laid-back and comfortable, these Washed Grey Shorts from Vans bring effortless street-style with a relaxed fit and durable cotton blend."
+  },
+  {
+    "id": 15,
+    "productName": "Cozy Black Cardigan",
+    "brandName": "Zara",
+    "cost": 52.99,
+    "stockAvailable": true,
+    "imagePath": "/assets/Clothes_Model/Classy_Blazer.jpg",
+    "brandImagePath": "/assets/Clothes_Brand/zara.png",
+    "description": "A soft, cozy black cardigan from Zara, perfect for layering. Features a relaxed fit and ribbed cuffs for an effortlessly elegant look."
+  },
+  {
+    "id": 16,
+    "productName": "Classic Denim Jacket",
+    "brandName": "Vans",
+    "cost": 81.0,
+    "stockAvailable": true,
+    "imagePath": "/assets/Clothes_Model/Denim_Shirt.jpg",
+    "brandImagePath": "/assets/Clothes_Brand/vans.png",
+    "description": "Vans brings you this timeless denim jacket with a rugged yet stylish appeal. Ideal for casual streetwear and cool weather adventures."
+  }
+]
